@@ -3,9 +3,9 @@
 
 int findMaxIndex(int arr[], int size) {
     int maxIdx = 0;
-    for (int i = 1; i < size; i++) {
-        if (arr[i] > arr[maxIdx]) {
-			maxIdx = i;
+    for (int j = 1; j < size; j++) {
+        if (arr[j] > arr[maxIdx]) {
+			maxIdx = j;
 		}
     }
     return maxIdx;
